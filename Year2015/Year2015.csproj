@@ -19,6 +19,7 @@
 
   <ItemGroup>
     <Compile Include="*.cs" />
+    <Compile Include="Day07\Expr.cs" />
   </ItemGroup>
 
 </Project>

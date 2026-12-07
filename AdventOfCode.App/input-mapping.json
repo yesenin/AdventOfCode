@@ -98,7 +98,7 @@
           "parts": [
             {
               "part": 1,
-              "sample": null,
+              "sample": "Inputs/2015/day07_sample.txt",
               "task": "Inputs/2015/day07_task.txt"
             },
             {
